@@ -7,8 +7,8 @@ import com.apollo.timeflow.R
 
 sealed class FontMappingType(
     val name: String,
-    @FontRes val fontRes: Int,
-    @StringRes val nameRes: Int,
+    @param:FontRes val fontRes: Int,
+    @param:StringRes val nameRes: Int,
 ) {
     data object PoppinsBold : FontMappingType(
         "Poppins Bold", R.font.poppins_bold, R.string.font_poppins_bold

@@ -8,7 +8,7 @@ import androidx.navigation.NavHostController
 import com.apollo.timeflow.module.settings.utils.FontMappingType
 
 object RootConfig {
-    val LocalFontNameConfig = compositionLocalOf<String> {
+    val LocalFontNameConfig = compositionLocalOf {
         FontMappingType.PoppinsBold.name
     }
 
